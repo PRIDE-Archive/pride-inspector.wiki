@@ -6,37 +6,40 @@
 
    1.3.	Search, access and download PRIDE Archive ‘complete’ public experiments through web-services, with search capabilities for modifications, species, disease, tissue, etc
 
-   1.4.	Distinct views on mass spectra, chromatograms, proteins, peptide-spectrum-matches, peptides, protein-groups, quantification and experiment details: Visualize all spectra and chromatograms with their fragment annotations; Automatic annotation of Fragment Ion information; Visualization of Quantitation Results by supporting study variables and abundances for Quantitation Experiments at protein and peptide levels 
+   1.4.	Distinct views on mass spectra, chromatograms, proteins, peptide-spectrum-matches, peptides, protein-groups, quantification and experiment details: 
+
+     - Visualize all spectra and chromatograms with their fragment annotations
+        - Automatic annotation of Fragment Ion information
+	- Automatic annotation for spectra using MS/MS fragment ions (if ion assignments are not included)	Support for various ion types, including co-eluting and immonium ions and amino acid annotation for different fragment ion series within a spectrum
+        - Filtering based on types of fragment ions and amino acid annotations 
+        - Ability to show/hide mass differences for amino acid annotations
+        - Configurable fragment ion mass error tolerance for performing the amino acid annotations
+        - Visualization of Mass Table to see the differences between assigned ions and spectrum peaks
+        - Visualization of the delta mass at Fragment Ion level
+        - Save a spectrum or chromatogram as an image. Supported formats include SVG, PNG, JPEG, GIF and PDF file. 
+        - Highlight peaks with m/z and intensity values in a spectrum.
+        - Export spectra data to mgf
+        - Show mass differences for selected peaks and annotated fragment ions, showing the sequence of the assigned peptide
+        - Automatic suggestion on possible amino acids and charges based on mass differences of the selected peaks
+        - Highlight peak with its m/z and intensity value
+        - Show categorized metadata for each spectrum or chromatogram and annotated precursor ions
+        - Batch loading for experiments containing large number of spectra
+        - Easy adjustment on the display size of spectra and chromatogram
+        - Show MS level and precursor details for each spectrum
+
+     - Visualization of Quantitation Results by supporting study variables and abundances for Quantitation Experiments at protein and peptide levels 
+     - Visualize original information from search engines, scores, p-values, thresholds and annotations 
+     - Visualization of protein group information in tree tables from original files and also visualization of Protein Inference information using graph representation
+     - Display short summary of key measurements on experiment quality like delta masses, protein modification annotations
 	
    1.5 Download additional protein details, such as the protein name and the most up-to-date protein sequence (for the following protein sequence databases: UniProt, UniParc, Ensembl).
-9.	
-Visualize original information from search engines, scores, p-values, thresholds and annotations 
-10.	Visualization of protein group information in tree tables from original files and also visualization of Protein Inference information using graph representation
-11.	Protein inference algorithm to those experiments without protein group information
-12.	A decoy identification filter is available for both the protein and peptide tabs and also filtering by PSM scores is supported
-13.	Display short summary of key measurements on experiment quality like delta masses, protein modification annotations
-14.	Ability to perform an initial data quality assessment using a statistical view with different charts for four different categories: all spectra, identified spectra, decoy identifications and target identifications
-15.	User-friendly download facility for private PRIDE experiments (suitable for journal reviewers and editors)
-16.	Metadata about the peptide/protein identification protocols: software properties, parameters, databases, files used, etc 
-17.	Rich documentation on usage and features
-B. Spectrum and Chromatogram Related Features
-1.	Automatic annotation for spectra using MS/MS fragment ions (if ion assignments are not included)
-2.	Support for various ion types, including co-eluting and immonium ions and amino acid annotation for different fragment ion series within a spectrum
-3.	Filtering based on types of fragment ions and amino acid annotations
-4.	Ability to show/hide mass differences for amino acid annotations
-5.	Configurable fragment ion mass error tolerance for performing the amino acid annotations
-6.	Visualization of Mass Table to see the differences between assigned ions and spectrum peaks
-7.	Visualization of the delta mass at Fragment Ion level
-8.	Save a spectrum or chromatogram as an image. Supported formats include SVG, PNG, JPEG, GIF and PDF file. 
-9.	Highlight peaks with m/z and intensity values in a spectrum.
-10.	Export spectra data to mgf
-11.	Show mass differences for selected peaks and annotated fragment ions, showing the sequence of the assigned peptide
-12.	Automatic suggestion on possible amino acids and charges based on mass differences of the selected peaks
-13.	Highlight peak with its m/z and intensity value
-14.	Show categorized metadata for each spectrum or chromatogram and annotated precursor ions
-15.	Batch loading for experiments containing large number of spectra
-16.	Easy adjustment on the display size of spectra and chromatogram
-17.	Show MS level and precursor details for each spectrum
+
+   1.6	Protein inference algorithm to those experiments without protein group information
+
+   1.7 Ability to perform an initial data quality assessment using a statistical view with different charts for four different categories: all spectra, identified spectra, decoy identifications and target identifications.
+
+   1.8 User-friendly download facility for private PRIDE experiments (suitable for journal reviewers and editors)
+
 C. Protein and Peptide Related Features
 1.	Show all protein identifications, together with the peptide-spectrum-matches and the spectra used for identification
 2.	Show general details about protein identifications (such as search engine, search database, search parameters, number of PSMs, number of unique peptides) from original data
