@@ -16,3 +16,6 @@ The protein panel shows all the information about identified proteins: protein l
 
 ![Protein Table](https://raw.githubusercontent.com/PRIDE-Toolsuite/pride-toolsuite.github.io/master/pride-inspector/javaDoc/docs/proteinTable.png)
 
+Finally, the sequence coverage is shown in a column for each protein: 
+
+![Protein Sequence coverage](https://raw.githubusercontent.com/PRIDE-Toolsuite/pride-toolsuite.github.io/master/pride-inspector/javaDoc/docs/coverage.png)
