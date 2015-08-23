@@ -6,4 +6,9 @@ The ‘Peptide View’ tab includes the information at PSM level for every pepti
 
 ## Peptide Information
 
+The Peptide Table also provides the information about each protein identified in the file. It provides information about the peptide sequence, Protein identifier, sequence length, isoelectric point, number of PSMs, and modification summary.
+
+![Peptide Table](https://raw.githubusercontent.com/PRIDE-Toolsuite/pride-toolsuite.github.io/master/pride-inspector/javaDoc/docs/peptideTable.png)   
+
 ## Protein Information
+
