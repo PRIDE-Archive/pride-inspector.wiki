@@ -12,3 +12,7 @@ The Peptide Table also provides the information about each protein identified in
 
 ## Protein Information
 
+The protein panel shows all the information about identified proteins: protein level scores, protein sequences, protein identifier, number of PSM for each protein, modifications and number of unique peptides. The first column is a three table structure when the protein inference is provided (![](https://raw.githubusercontent.com/PRIDE-Toolsuite/pride-toolsuite.github.io/master/pride-inspector/javaDoc/docs/plus.png)), if the use click in the sign the group is collapsed. 
+
+![Protein Table](https://raw.githubusercontent.com/PRIDE-Toolsuite/pride-toolsuite.github.io/master/pride-inspector/javaDoc/docs/proteinTable.png)
+
