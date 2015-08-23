@@ -28,73 +28,58 @@
         - Show MS level and precursor details for each spectrum
 
      - Visualization of Quantitation Results by supporting study variables and abundances for Quantitation Experiments at protein and peptide levels 
-     - Visualize original information from search engines, scores, p-values, thresholds and annotations 
+     - Visualize original information from PSM/Peptide/Protein search engines, scores, p-values, thresholds and annotations 
+        - Show all protein identifications, together with the peptide-spectrum-matches and the spectra used for identification.
+        - Show general details about protein identifications (such as search engine, search database, search parameters, number of PSMs, number of unique peptides) from original data
+        - Automatic correction of poorly formatted protein accessions by using web services to retrieve protein names, protein status and protein sequences from different protein databases (for UniProt, UniParc, Ensembl)
+        - Show Protein sequence information for those files that contains sequences such as mzIdentML and mzTab
+        - Calculate the theoretical pI for both protein and peptide identifications
+        - Show the protein group for those files that contains Protein Group information
+        - Calculate delta m/z for each peptide (difference between the theoretical and the experimental m/z). Highlighting is also done according to the chosen threshold (4 Da)
+        - Show for each peptide the list of PSM with the corresponding information of protein modifications, scores, etc 
+        - Hyperlink all valid protein accessions and protein modifications accessions.
+        - Possibility to filter by PSM ranks 
      - Visualization of protein group information in tree tables from original files and also visualization of Protein Inference information using graph representation
      - Display short summary of key measurements on experiment quality like delta masses, protein modification annotations
 	
    1.5 Download additional protein details, such as the protein name and the most up-to-date protein sequence (for the following protein sequence databases: UniProt, UniParc, Ensembl).
 
-   1.6	Protein inference algorithm to those experiments without protein group information
+   1.6	Protein inference algorithm to those experiments without protein group information.
+     - 	Display Protein group information and the relation between protein-peptides-PSMs
+     - Select different topologies to visualize the protein group information
+     - Collapse and un-collapse peptide and PSMs information
+     - Highlight the differences between peptides and PSMs 
+     - Filter the data by PSMs scores
+     - Compute the number of shared peptides and PSMs by protein 
+     - Highlight the overlapping peptides and the protein groups
 
    1.7 Ability to perform an initial data quality assessment using a statistical view with different charts for four different categories: all spectra, identified spectra, decoy identifications and target identifications.
 
    1.8 User-friendly download facility for private PRIDE experiments (suitable for journal reviewers and editors)
-
-C. Protein and Peptide Related Features
-1.	Show all protein identifications, together with the peptide-spectrum-matches and the spectra used for identification
-2.	Show general details about protein identifications (such as search engine, search database, search parameters, number of PSMs, number of unique peptides) from original data
-3.	Automatic correction of poorly formatted protein accessions by using web services to retrieve protein names, protein status and protein sequences from different protein databases (for UniProt, UniParc, Ensembl)
-4.	Show Protein sequence information for those files that contains sequences such as mzIdentML and mzTab
-5.	Calculate the theoretical pI for both protein and peptide identifications
-6.	Sow the protein group for those files that contains Protein Group information
-7.	Calculate delta m/z for each peptide (difference between the theoretical and the experimental m/z). Highlighting is also done according to the chosen threshold (4 Da)
-8.	Show for each peptide the list of PSM with the corresponding information of protein modifications, scores, etc 
-9.	Hyperlink all valid protein accessions and protein modifications accessions.
-10.	Possibility to filter by PSM ranks 
-D. Protein Inference Visualization 
-1.	Display Protein group information and the relation between protein-peptides-PSMs
-2.	Select different topologies to visualize the protein group information
-3.	Collapse and un-collapse peptide and PSMs information
-4.	Highlight the differences between peptides and PSMs 
-5.	Filter the data by PSMs scores
-6.	Compute the number of shared peptides and PSMs by protein 
-7.	Highlight the overlapping peptides and the protein groups
-E. Decoy Filter Features
-1.	Set a decoy filter based on position of the decoy filter string for each protein identification
-2.	Show only decoy protein and peptide identifications
-3.	Show only non-decoy protein and peptide identifications
-4.	Undo decoy filter
-5.	Set PSM filter
-F. Experiment Detail Related Features
-1.	Display experiment details, including sample, protocol and instrument configurations. The overview tab is split in three different views: ‘Experiment General’, ‘Sample and Protocol’, and ‘Instrument and Processing’
-2.	Information about the peptide/protein identification protocols: databases, software, search parameters, etc
-3.	Possibility to export the peptide/protein identifications to mzTab files
-H. Quantification Related Features
-1.	Show the quantification method that has been used and the current study variables and abundances for each variable
-2.	Show a summary of sample study variables and the abundances details for each quantification reagent
-3.	Show quantification ratios for both proteins and peptides based on a selected for all the study variables or for abundances depending of the selection of (abundances or study variables)
-4.	Possibility to multi-select peptide isoforms for the same Protein 
-5.	Display bar charts based on quantification ratios
-6.	Map filtered proteins identifications to the Ensembl web Karyotype Viewer
-7.	Save/Print the protein quantification data to a file
-I. Summary Chart Related Features
-1.	‘Delta m/z’ distribution for all peptides, including all spectra, identified, non-identified, target and decoy identifications
-2.	Histogram on number of peptides per protein identification (percentage of controversial identifications)
-3.	Histogram on the distribution of missed tryptic cleavages for all peptides including all spectra, identified, non-identified, target and decoy identifications
-4.	Average MS/MS spectrum (for all spectra, or filtering between identified and unidentified spectra)
-5.	Histogram on the distribution of precursor ion charge for identified spectra including all spectra, identified, non-identified, target and decoy identifications 
-6.	Precursor ion masses distribution for all spectra including all spectra, identified, non-identified, target and decoy identifications. It is also possible to visualize a human, mouse and PRIDE reference curves
-7.	Histogram on number of peaks per spectrum including all spectra, identified, non-identified, target and decoy identifications 
-8.	Histogram on peak intensity for all spectra (for all, or filtering between identified and unidentified spectra) including all spectra, identified, non-identified, target and decoy identifications
-9.	Histogram on number of peaks per spectrum including all spectra, identified, non-identified, target and decoy identifications
-10.	Distribution of Peptide per Ratio showing all the quantitation study variables and abundances
-11.	Save/Print all charts as images
-12.	Zoom in/out ability for all the charts
-13.	Easy navigation between charts
-J. Other Features
-1.	Multiple table row selection for export
-2.	Sorting for all table columns
-3.	Show/hide table columns
-4.	Search content within a table
-5.	Show/hide the side panel
-6.	Open compressed (gzipped) PRIDE XML and mzML files
+	
+   1.9 Experiment Detail Related Features
+     - Display experiment details, including sample, protocol and instrument configurations. The overview tab is split in three different views: ‘Experiment General’, ‘Sample and Protocol’, and ‘Instrument and Processing’
+     - Information about the peptide/protein identification protocols: databases, software, search parameters, etc
+     - Possibility to export the peptide/protein identifications to mzTab files
+   1.10 Quantification Related Features
+     - Show the quantification method that has been used and the current study variables and abundances for each variable
+     - Show a summary of sample study variables and the abundances details for each quantification reagent
+     - Show quantification ratios for both proteins and peptides based on a selected for all the study variables or for abundances depending of the selection of (abundances or study variables)
+     - Possibility to multi-select peptide isoforms for the same Protein 
+     - Display bar charts based on quantification ratios
+     - Map filtered proteins identifications to the Ensembl web Karyotype Viewer
+     - Save/Print the protein quantification data to a file
+   1.11 Summary Chart Related Features
+     - ‘Delta m/z’ distribution for all peptides, including all spectra, identified, non-identified, target and decoy identifications
+     - Histogram on number of peptides per protein identification (percentage of controversial identifications)
+     - Histogram on the distribution of missed tryptic cleavages for all peptides including all spectra, identified, non-identified, target and decoy identifications
+     - Average MS/MS spectrum (for all spectra, or filtering between identified and unidentified spectra)
+     - Histogram on the distribution of precursor ion charge for identified spectra including all spectra, identified, non-identified, target and decoy identifications 
+     - Precursor ion masses distribution for all spectra including all spectra, identified, non-identified, target and decoy identifications. It is also possible to visualize a human, mouse and PRIDE reference curves
+     - Histogram on number of peaks per spectrum including all spectra, identified, non-identified, target and decoy identifications 
+     - Histogram on peak intensity for all spectra (for all, or filtering between identified and unidentified spectra) including all spectra, identified, non-identified, target and decoy identifications
+     - Histogram on number of peaks per spectrum including all spectra, identified, non-identified, target and decoy identifications
+     - Distribution of Peptide per Ratio showing all the quantitation study variables and abundances
+     - Save/Print all charts as images
+     - Zoom in/out ability for all the charts
+     - Easy navigation between charts
